@@ -1,0 +1,20 @@
+THỰC HÀNH 5
+Yêu cầu trình bày và nộp bài
+1. Nội dung trình bày
+	•	Sinh viên quay video trình bày kết quả Thực hành tuần 05
+	•	Thời lượng video: không quá 5 phút.
+	•	Sinh viên cần giải thích dựa trên cách hiểu của bản thân, đặc biệt là source code, cách xử lý và luồng hoạt động của chương trình.
+Yêu cầu quan trọng: Sinh viên có thể sử dụng AI để hỗ trợ trong quá trình thực hành, nhưng phải hiểu và giải thích được source code do mình nộp. Việc trình bày không nhằm kiểm tra khả năng đọc lại nội dung do AI tạo ra, mà nhằm đánh giá mức độ hiểu bài của sinh viên.
+2. Quy định nộp bài
+Chuẩn bị bài nộp theo cấu trúc:
+mssv.zip
+  |-- source/   (source code)
+  |-- mssv_th5.mp4   (video trình bày có tiếng)
+Do file ZIP có thể có dung lượng lớn, sinh viên upload file lên Google Drive, sau đó nộp trên Moodle một file .txt chứa đường dẫn Google Drive.
+3. Lưu ý
+	•	Đường dẫn Google Drive phải được cấp quyền truy cập và duy trì truy cập trong suốt học kỳ.
+	•	Sinh viên tự kiểm tra quyền truy cập của đường dẫn trước khi nộp bài.
+	•	Bài nộp không đúng cấu trúc, thiếu video, thiếu source code hoặc không thể truy cập đường dẫn sẽ được xem là không đáp ứng yêu cầu nộp bài.
+	•	Bài không đáp ứng yêu cầu nộp bài theo quy định sẽ được tính 0 điểm.
+
+
