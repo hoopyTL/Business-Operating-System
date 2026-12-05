@@ -78,4 +78,41 @@ public class ContractsController(IContractService contractService) : ControllerB
             "Contract updated successfully.",
             HttpContext.TraceIdentifier));
     }
+
+    [HttpPost("{id:int}/attachments")]
+    [ProducesResponseType(typeof(ApiResponse<ContractAttachmentResponse>), StatusCodes.Status201Created)]
+    [ProducesResponseType(typeof(ApiErrorResponse), StatusCodes.Status400BadRequest)]
+    [ProducesResponseType(typeof(ApiErrorResponse), StatusCodes.Status404NotFound)]
+    [ProducesResponseType(typeof(ApiErrorResponse), StatusCodes.Status422UnprocessableEntity)]
+    public async Task<ActionResult<ApiResponse<ContractAttachmentResponse>>> AddAttachment(
+        int id,
+        [FromBody] AddContractAttachmentRequest request,
+        CancellationToken cancellationToken)
+    {
+        // Bổ sung tệp đính kèm cho hợp đồng (cưỡng chế CTR-01)
+        var created = await contractService.AddAttachmentAsync(id, request, cancellationToken);
+        var response = ApiResponse.Ok(
+            created,
+            "Contract attachment added successfully.",
+            HttpContext.TraceIdentifier);
+
+        return StatusCode(StatusCodes.Status201Created, response);
+    }
+
+    [HttpDelete("{id:int}/attachments/{attachmentId:int}")]
+    [ProducesResponseType(typeof(ApiResponse<object?>), StatusCodes.Status200OK)]
+    [ProducesResponseType(typeof(ApiErrorResponse), StatusCodes.Status404NotFound)]
+    [ProducesResponseType(typeof(ApiErrorResponse), StatusCodes.Status422UnprocessableEntity)]
+    public async Task<ActionResult<ApiResponse<object?>>> DeleteAttachment(
+        int id,
+        int attachmentId,
+        CancellationToken cancellationToken)
+    {
+        // Xóa tệp đính kèm khỏi hợp đồng (cưỡng chế CTR-01)
+        await contractService.DeleteAttachmentAsync(id, attachmentId, cancellationToken);
+        return Ok(ApiResponse.Ok<object?>(
+            null,
+            "Contract attachment deleted successfully.",
+            HttpContext.TraceIdentifier));
+    }
 }

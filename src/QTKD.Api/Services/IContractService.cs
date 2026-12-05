@@ -21,4 +21,14 @@ public interface IContractService
         int id,
         UpdateContractRequest request,
         CancellationToken cancellationToken = default);
+
+    Task<ContractAttachmentResponse> AddAttachmentAsync(
+        int contractId,
+        AddContractAttachmentRequest request,
+        CancellationToken cancellationToken = default);
+
+    Task DeleteAttachmentAsync(
+        int contractId,
+        int attachmentId,
+        CancellationToken cancellationToken = default);
 }

@@ -306,6 +306,111 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
         return MapToDetailResponse(contract);
     }
 
+    public async Task<ContractAttachmentResponse> AddAttachmentAsync(
+        int contractId,
+        AddContractAttachmentRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        // 1. Tìm hợp đồng cần bổ sung tệp đính kèm
+        var contract = await dbContext.Contracts
+            .FirstOrDefaultAsync(c => c.Id == contractId, cancellationToken)
+            ?? throw new NotFoundException(
+                "CONTRACT_NOT_FOUND",
+                $"Contract with id {contractId} was not found.");
+
+        // 2. Cưỡng chế CTR-01: chỉ cho thêm tệp khi hợp đồng ở Draft hoặc RevisionRequested
+        var editViolation = ContractRules.ValidateCanEdit(contract.Status);
+        if (editViolation is not null)
+        {
+            throw new BusinessRuleException(
+                editViolation.Code,
+                editViolation.Message,
+                [new ApiErrorDetail(editViolation.Field, editViolation.Message)]);
+        }
+
+        // 3. Kiểm tra FileName và FileUrl bắt buộc + độ dài hợp lệ
+        var fileName = request.FileName?.Trim() ?? string.Empty;
+        var fileUrl = request.FileUrl?.Trim() ?? string.Empty;
+        var errors = new List<ApiErrorDetail>();
+
+        if (string.IsNullOrWhiteSpace(fileName))
+        {
+            errors.Add(new ApiErrorDetail("fileName", "Attachment FileName is required."));
+        }
+        else if (fileName.Length > 255)
+        {
+            errors.Add(new ApiErrorDetail("fileName", "Attachment FileName must not exceed 255 characters."));
+        }
+
+        if (string.IsNullOrWhiteSpace(fileUrl))
+        {
+            errors.Add(new ApiErrorDetail("fileUrl", "Attachment FileUrl is required."));
+        }
+        else if (fileUrl.Length > 1000)
+        {
+            errors.Add(new ApiErrorDetail("fileUrl", "Attachment FileUrl must not exceed 1000 characters."));
+        }
+
+        if (errors.Count > 0)
+        {
+            throw new ValidationException("Attachment data is invalid.", errors);
+        }
+
+        // 4. Lưu tệp đính kèm mới và cập nhật thời điểm chỉnh sửa hợp đồng
+        var now = DateTime.UtcNow;
+        var attachment = new ContractAttachment
+        {
+            ContractId = contract.Id,
+            FileName = fileName,
+            FileUrl = fileUrl,
+            UploadedAt = now
+        };
+
+        dbContext.ContractAttachments.Add(attachment);
+        contract.UpdatedAt = now;
+        await dbContext.SaveChangesAsync(cancellationToken);
+
+        return new ContractAttachmentResponse(
+            attachment.Id,
+            attachment.FileName,
+            attachment.FileUrl,
+            attachment.UploadedAt);
+    }
+
+    public async Task DeleteAttachmentAsync(
+        int contractId,
+        int attachmentId,
+        CancellationToken cancellationToken = default)
+    {
+        // 1. Tìm hợp đồng kèm danh sách tệp đính kèm hiện tại
+        var contract = await dbContext.Contracts
+            .Include(c => c.Attachments)
+            .FirstOrDefaultAsync(c => c.Id == contractId, cancellationToken)
+            ?? throw new NotFoundException(
+                "CONTRACT_NOT_FOUND",
+                $"Contract with id {contractId} was not found.");
+
+        // 2. Cưỡng chế CTR-01: không cho xóa tệp khi hợp đồng đã trình duyệt/khóa
+        var editViolation = ContractRules.ValidateCanEdit(contract.Status);
+        if (editViolation is not null)
+        {
+            throw new BusinessRuleException(
+                editViolation.Code,
+                editViolation.Message,
+                [new ApiErrorDetail(editViolation.Field, editViolation.Message)]);
+        }
+
+        // 3. Tìm tệp theo attachmentId thuộc đúng hợp đồng và thực hiện xóa
+        var attachment = contract.Attachments.FirstOrDefault(a => a.Id == attachmentId)
+            ?? throw new NotFoundException(
+                "CONTRACT_ATTACHMENT_NOT_FOUND",
+                $"Attachment with id {attachmentId} was not found on contract {contractId}.");
+
+        dbContext.ContractAttachments.Remove(attachment);
+        contract.UpdatedAt = DateTime.UtcNow;
+        await dbContext.SaveChangesAsync(cancellationToken);
+    }
+
     private async Task<Customer> EnsureActiveCustomerAsync(int customerId, CancellationToken cancellationToken)
     {
         var customer = await dbContext.Customers
