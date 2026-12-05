@@ -2,20 +2,23 @@
 
 ## 1. Sơ đồ thành phần Solution
 
-Solution `QTKD.sln` tổ chức theo kiến trúc phân tầng theo thư mục trong `src/QTKD.Api`, đảm bảo tách bạch rõ 3 lớp: API, xử lý nghiệp vụ và truy cập dữ liệu.
+Solution `QTKD.sln` tổ chức theo kiến trúc phân tầng theo thư mục trong `src/QTKD.Api`, đảm bảo tách bạch rõ 4 lớp: API/Middleware, xử lý nghiệp vụ, quy tắc Domain và truy cập dữ liệu.
 
 ```mermaid
 flowchart LR
-    Client["Swagger / Postman / HTTP Client"] --> Controllers["Controllers\n(CustomersController, ContractsController)"]
-    Controllers --> Services["Services\n(CustomerService, ContractService)"]
+    Client["Swagger / Postman / HTTP Client"] --> Middleware["Middleware\n(GlobalExceptionMiddleware)"]
+    Middleware --> Controllers["Controllers\n(CustomersController, ContractsController, PriceListsController)"]
+    Controllers --> Services["Services\n(CustomerService, ContractService, PricingService)"]
+    Services --> Rules["Domain/Rules\n(ContractRules: CTR-01..03)"]
     Services --> Domain["Domain\n(Entities, Enums)"]
     Services --> Data["Data\n(QtkdDbContext, Configurations, Seed)"]
     Data --> Postgres[("PostgreSQL 16\nqtkd_dev")]
 ```
 
 Nguyên tắc phụ thuộc:
-- `Controllers/` chỉ nhận HTTP request, gọi `Services/` và trả DTO; không truy cập trực tiếp `QtkdDbContext`.
-- `Domain/` chứa Entities và Enums thuần C#, không phụ thuộc EF Core hay ASP.NET Core.
+- `Middleware/` xử lý tập trung các ngoại lệ ứng dụng (`AppException`) và lỗi ràng buộc cơ sở dữ liệu sang `ApiErrorResponse` chuẩn.
+- `Controllers/` chỉ nhận HTTP request, gọi `Services/` và bọc kết quả trong `ApiResponse<T>`; không truy cập trực tiếp `QtkdDbContext`.
+- `Domain/` chứa Entities, Enums và lớp quy tắc thuần `ContractRules` (`CTR-01`, `CTR-02`, `CTR-03`), không phụ thuộc EF Core hay ASP.NET Core.
 - `Data/` cấu hình ánh xạ bảng, khóa chính, khóa ngoại và index bằng Fluent API (`IEntityTypeConfiguration<T>`).
 
 ## 2. Sơ đồ thực thể quan hệ (ERD)
