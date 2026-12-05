@@ -1,6 +1,6 @@
 # Hệ thống Quản trị Kinh doanh (QTKD) — Web API
 
-Ứng dụng ASP.NET Core Web API quản lý khách hàng (`Customer`), hợp đồng (`Contract`), bảng giá (`PriceList`/`PriceItem`) và luồng trình duyệt hợp đồng cho doanh nghiệp logistics, sử dụng Entity Framework Core và PostgreSQL.
+Ứng dụng ASP.NET Core Web API quản lý khách hàng (`Customer`), hợp đồng (`Contract` + `ContractAttachment`), bảng giá (`PriceList` / `PriceItem`) và luồng trình duyệt hợp đồng (`US03`) kèm cưỡng chế các quy tắc nghiệp vụ `CTR-01`, `CTR-02`, `CTR-03` cho doanh nghiệp logistics, sử dụng Entity Framework Core và PostgreSQL.
 
 ## Yêu cầu môi trường
 
@@ -61,52 +61,120 @@ Khi khởi chạy ở môi trường `Development`, ứng dụng tự động n�
 
 Mở Swagger UI tại `http://localhost:5014/swagger` (cổng mặc định trong `Properties/launchSettings.json`).
 
-## 5. Kiểm thử các endpoint đọc dữ liệu
+## 5. Kiểm thử luồng nghiệp vụ đầy đủ
+
+### 5.1. Luồng US03: Tạo Customer -> Tạo Contract Draft -> Submit lỗi (CTR-02) -> Bổ sung -> Submit thành công -> Kiểm tra Double-Submit & CTR-01/CTR-03
 
 ```bash
-# Lấy danh sách khách hàng (HTTP 200)
-curl -i -s http://localhost:5014/api/customers
+# 1. Tạo khách hàng mới (HTTP 201)
+curl -i -s -X POST http://localhost:5014/api/customers \
+  -H "Content-Type: application/json" \
+  -d '{"code":"KH-2026-003","name":"Công ty Logistics Phương Nam","taxCode":"0315556677","address":"TP.HCM","representative":"Lê Hoàng Nam","contactInfo":"sales@phuongnam.vn"}'
 
-# Lấy chi tiết hợp đồng theo Id (HTTP 200)
-curl -i -s http://localhost:5014/api/contracts/1
+# 2. Tạo hợp đồng ở trạng thái Draft nhưng còn thiếu TotalValue (> 0), ServiceTerms và Attachment (HTTP 201)
+curl -i -s -X POST http://localhost:5014/api/contracts \
+  -H "Content-Type: application/json" \
+  -d '{"contractNo":"HD-2026-019","customerId":3,"startDate":"2026-06-01","endDate":"2027-05-31","totalValue":0,"paymentTerms":"Net 30","serviceTerms":null}'
 
-# Kiểm tra trường hợp không tồn tại (HTTP 404)
-curl -i -s http://localhost:5014/api/contracts/999
+# 3. Thử chuyển Draft thẳng sang Approved qua PUT -> bị chặn theo CTR-03 (HTTP 422)
+curl -i -s -X PUT http://localhost:5014/api/contracts/2 \
+  -H "Content-Type: application/json" \
+  -d '{"contractNo":"HD-2026-019","customerId":3,"startDate":"2026-06-01","endDate":"2027-05-31","totalValue":0,"paymentTerms":"Net 30","serviceTerms":null,"status":"Approved"}'
+
+# 4. Gửi trình duyệt khi còn thiếu dữ liệu -> bị từ chối theo CTR-02, DB giữ nguyên Draft (HTTP 422)
+curl -i -s -X POST http://localhost:5014/api/contracts/2/submit
+
+# 5. Bổ sung TotalValue, ServiceTerms và tệp đính kèm (HTTP 200 & HTTP 201)
+curl -i -s -X PUT http://localhost:5014/api/contracts/2 \
+  -H "Content-Type: application/json" \
+  -d '{"contractNo":"HD-2026-019","customerId":3,"startDate":"2026-06-01","endDate":"2027-05-31","totalValue":850000000,"paymentTerms":"Net 30","serviceTerms":"Dịch vụ vận chuyển container tuyến Nam-Bắc"}'
+
+curl -i -s -X POST http://localhost:5014/api/contracts/2/attachments \
+  -H "Content-Type: application/json" \
+  -d '{"fileName":"HD-2026-019-draft.pdf","fileUrl":"/storage/contracts/HD-2026-019-draft.pdf"}'
+
+# 6. Gửi lại trình duyệt kèm Idempotency-Key -> thành công, chuyển sang PendingApproval (HTTP 200)
+curl -i -s -X POST http://localhost:5014/api/contracts/2/submit \
+  -H "Idempotency-Key: sub-hd-2026-019-v1"
+
+# 7. Gửi lặp cùng Idempotency-Key -> trả kết quả idempotent (HTTP 200, isIdempotentReplay=true, không ghi DB)
+curl -i -s -X POST http://localhost:5014/api/contracts/2/submit \
+  -H "Idempotency-Key: sub-hd-2026-019-v1"
+
+# 8. Gửi lặp không có khóa hoặc khác khóa -> bị chặn xung đột (HTTP 409)
+curl -i -s -X POST http://localhost:5014/api/contracts/2/submit
+
+# 9. Thử sửa hợp đồng đang ở PendingApproval -> bị chặn theo CTR-01 (HTTP 422)
+curl -i -s -X PUT http://localhost:5014/api/contracts/2 \
+  -H "Content-Type: application/json" \
+  -d '{"contractNo":"HD-2026-019","customerId":3,"startDate":"2026-06-01","endDate":"2027-05-31","totalValue":999000000,"paymentTerms":"Net 15","serviceTerms":"Thử sửa sau khi gửi"}'
 ```
 
-Đối chiếu trực tiếp với các bảng và dữ liệu trong PostgreSQL:
+### 5.2. Kiểm thử Pricing (`PriceList` & `PriceItem`)
+
+```bash
+# Tạo bảng giá mới (HTTP 201)
+curl -i -s -X POST http://localhost:5014/api/pricelists \
+  -H "Content-Type: application/json" \
+  -d '{"name":"Bảng giá Logistics 2026 - Phương Nam","customerId":3,"contractId":2,"effectiveDate":"2026-06-01","endDate":"2027-05-31"}'
+
+# Thêm hạng mục đơn giá hợp lệ (HTTP 201) và kiểm tra đơn giá <= 0 (HTTP 422)
+curl -i -s -X POST http://localhost:5014/api/pricelists/2/items \
+  -H "Content-Type: application/json" \
+  -d '{"serviceCode":"CONT-40FT","serviceName":"Bốc xếp container 40ft","unit":"Container","unitPrice":2400000}'
+
+curl -i -s -X POST http://localhost:5014/api/pricelists/2/items \
+  -H "Content-Type: application/json" \
+  -d '{"serviceCode":"BAD-ITEM","serviceName":"Đơn giá không hợp lệ","unit":"Container","unitPrice":0}'
+```
+
+### 5.3. Đối chiếu dữ liệu trong PostgreSQL
 
 ```bash
 docker exec -it qtkd-postgres psql -U qtkd_user -d qtkd_dev \
-  -c "\dt" \
-  -c 'SELECT "Id", "Code", "Name", "TaxCode", "Status" FROM customers;' \
-  -c 'SELECT "Id", "ContractNo", "CustomerId", "StartDate", "EndDate", "TotalValue", "Status" FROM contracts;' \
-  -c 'SELECT "Id", "Name", "CustomerId", "ContractId", "EffectiveDate" FROM price_lists;' \
-  -c 'SELECT "Id", "PriceListId", "ServiceCode", "ServiceName", "Unit", "UnitPrice" FROM price_items;'
+  -c 'SELECT "Id", "Code", "Name", "Status" FROM customers ORDER BY "Id";' \
+  -c 'SELECT "Id", "ContractNo", "CustomerId", "TotalValue", "Status", "SubmittedAt", "SubmissionKey" FROM contracts ORDER BY "Id";' \
+  -c 'SELECT "Id", "ContractId", "FileName", "FileUrl" FROM contract_attachments ORDER BY "Id";' \
+  -c 'SELECT "Id", "Name", "CustomerId", "ContractId", "EffectiveDate" FROM price_lists ORDER BY "Id";' \
+  -c 'SELECT "Id", "PriceListId", "ServiceCode", "ServiceName", "Unit", "UnitPrice" FROM price_items ORDER BY "Id";'
 ```
 
-## 6. Cấu trúc dự án
+## 6. Kiểm tra chất lượng mã nguồn
+
+```bash
+dotnet format QTKD.sln --verify-no-changes
+dotnet build QTKD.sln --no-incremental
+```
+
+## 7. Cấu trúc dự án và tài liệu
 
 ```text
 .
 ├── QTKD.sln
+├── .editorconfig
+├── Directory.Build.props
 ├── compose.yaml
 ├── .env.example
 ├── docker/
 │   └── init-db.sql
 ├── src/
 │   └── QTKD.Api/
-│       ├── Controllers/     # Tiếp nhận HTTP request và trả response
-│       ├── Services/        # Xử lý nghiệp vụ
-│       ├── Domain/          # Entities và Enums thuần C#
-│       ├── DTOs/            # Dữ liệu vào/ra của API
+│       ├── Common/          # Mẫu phản hồi chuẩn ApiResponse<T> & ApiErrorResponse
+│       ├── Exceptions/      # Ngoại lệ ứng dụng ánh xạ 400 / 404 / 409 / 422
+│       ├── Middleware/      # GlobalExceptionMiddleware xử lý lỗi tập trung
+│       ├── Controllers/     # CustomersController, ContractsController, PriceListsController
+│       ├── Services/        # CustomerService, ContractService, PricingService
+│       ├── Domain/
+│       │   ├── Entities/    # Entities thuần C#
+│       │   ├── Enums/       # CustomerStatus, ContractStatus
+│       │   └── Rules/       # Quy tắc nghiệp vụ ContractRules (CTR-01..03)
+│       ├── DTOs/            # Customers/, Contracts/, Pricing/
 │       ├── Data/            # QtkdDbContext, Fluent Configurations và Seed
 │       └── Migrations/      # EF Core Migrations
 └── docs/
-    ├── database-design.md   # Sơ đồ thành phần và ERD cơ sở dữ liệu
-    ├── evidence/            # Ảnh chụp kiểm chứng (Swagger, curl, PostgreSQL)
-    │   ├── 01-swagger-ui-endpoints.png
-    │   ├── 02-api-read-endpoints-curl.png
-    │   └── 03-postgresql-schema-and-seed.png
+    ├── api-specification.md # Danh sách API, mẫu phản hồi/lỗi và request/response mẫu
+    ├── business-rules.md    # Đặc tả US03, giả định CTR-02, giới hạn mô phỏng, bảng đối chiếu code
+    ├── database-design.md   # Sơ đồ thành phần kiến trúc và ERD cơ sở dữ liệu
+    ├── evidence/            # Ảnh chụp kiểm chứng API và PostgreSQL
     └── requirements/        # Tài liệu đề bài và yêu cầu nộp bài
 ```
