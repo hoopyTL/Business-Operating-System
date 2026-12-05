@@ -1,14 +1,16 @@
 using Microsoft.EntityFrameworkCore;
 using QTKD.Api.Data;
 using QTKD.Api.DTOs.Contracts;
+using QTKD.Api.Exceptions;
 
 namespace QTKD.Api.Services;
 
 public class ContractService(QtkdDbContext dbContext) : IContractService
 {
-    public async Task<ContractDetailResponse?> GetByIdAsync(int id, CancellationToken cancellationToken = default)
+    public async Task<ContractDetailResponse> GetByIdAsync(int id, CancellationToken cancellationToken = default)
     {
-        return await dbContext.Contracts
+        // Truy vấn chi tiết hợp đồng kèm thông tin khách hàng và danh sách tệp đính kèm
+        var contract = await dbContext.Contracts
             .AsNoTracking()
             .Where(c => c.Id == id)
             .Select(c => new ContractDetailResponse(
@@ -35,5 +37,10 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
                         a.UploadedAt))
                     .ToList()))
             .FirstOrDefaultAsync(cancellationToken);
+
+        // Ném NotFoundException để GlobalExceptionMiddleware chuyển thành HTTP 404 chuẩn
+        return contract ?? throw new NotFoundException(
+            "CONTRACT_NOT_FOUND",
+            $"Contract with id {id} was not found.");
     }
 }
