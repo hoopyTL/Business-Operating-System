@@ -1,5 +1,6 @@
 namespace QTKD.Api.DTOs.Contracts;
 
+// Thông tin một tệp đính kèm thuộc hợp đồng
 public record ContractAttachmentResponse(
     int Id,
     string FileName,
@@ -7,6 +8,7 @@ public record ContractAttachmentResponse(
     DateTime UploadedAt
 );
 
+// Thông tin chi tiết hợp đồng kèm khách hàng và danh sách tệp đính kèm
 public record ContractDetailResponse(
     int Id,
     string ContractNo,
@@ -20,6 +22,7 @@ public record ContractDetailResponse(
     string? ServiceTerms,
     string Status,
     DateTime? SubmittedAt,
+    string? SubmissionKey,
     DateTime CreatedAt,
     DateTime? UpdatedAt,
     IReadOnlyList<ContractAttachmentResponse> Attachments
