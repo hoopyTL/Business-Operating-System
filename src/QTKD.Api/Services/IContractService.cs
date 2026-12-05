@@ -31,4 +31,10 @@ public interface IContractService
         int contractId,
         int attachmentId,
         CancellationToken cancellationToken = default);
+
+    Task<SubmitContractResponse> SubmitAsync(
+        int id,
+        string? idempotencyKeyHeader = null,
+        SubmitContractRequest? request = null,
+        CancellationToken cancellationToken = default);
 }

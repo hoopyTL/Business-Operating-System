@@ -411,6 +411,149 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
         await dbContext.SaveChangesAsync(cancellationToken);
     }
 
+    public async Task<SubmitContractResponse> SubmitAsync(
+        int id,
+        string? idempotencyKeyHeader = null,
+        SubmitContractRequest? request = null,
+        CancellationToken cancellationToken = default)
+    {
+        const string approvalSimulationNote =
+            "Approval workflow is simulated in the current phase: the contract is validated and transitioned to PendingApproval without creating multi-level approval tasks.";
+
+        // 1. Chuẩn hóa và đối chiếu khóa chống gửi lặp từ header Idempotency-Key và body submissionKey
+        var effectiveKey = ResolveSubmissionKey(idempotencyKeyHeader, request?.SubmissionKey);
+
+        // 2. Tải hợp đồng kèm thông tin khách hàng và tệp đính kèm để kiểm tra CTR-02
+        var contract = await dbContext.Contracts
+            .Include(c => c.Customer)
+            .Include(c => c.Attachments)
+            .FirstOrDefaultAsync(c => c.Id == id, cancellationToken)
+            ?? throw new NotFoundException(
+                "CONTRACT_NOT_FOUND",
+                $"Contract with id {id} was not found.");
+
+        // 3. Chống submit lặp: nếu đã ở PendingApproval thì chỉ trả replay khi khớp đúng SubmissionKey
+        if (contract.Status == ContractStatus.PendingApproval)
+        {
+            if (!string.IsNullOrEmpty(effectiveKey) &&
+                string.Equals(contract.SubmissionKey, effectiveKey, StringComparison.Ordinal))
+            {
+                return new SubmitContractResponse(
+                    contract.Id,
+                    contract.ContractNo,
+                    ContractStatus.PendingApproval.ToString(),
+                    ContractStatus.PendingApproval.ToString(),
+                    contract.SubmittedAt ?? contract.UpdatedAt ?? contract.CreatedAt,
+                    contract.SubmissionKey,
+                    true,
+                    approvalSimulationNote);
+            }
+
+            throw new ConflictException(
+                "CONTRACT_ALREADY_SUBMITTED",
+                $"Contract '{contract.ContractNo}' has already been submitted for approval.",
+                [new ApiErrorDetail("status", "Contract is already in PendingApproval status.")]);
+        }
+
+        // 4. Kiểm tra trạng thái nguồn hợp lệ (chỉ cho gửi từ Draft hoặc RevisionRequested)
+        var sourceStatusViolation = ContractRules.ValidateCanSubmitFromStatus(contract.Status);
+        if (sourceStatusViolation is not null)
+        {
+            throw new ConflictException(
+                sourceStatusViolation.Code,
+                sourceStatusViolation.Message,
+                [new ApiErrorDetail(sourceStatusViolation.Field, sourceStatusViolation.Message)]);
+        }
+
+        // 5. Kiểm tra luồng chuyển trạng thái sang PendingApproval theo CTR-03 (không nhảy thẳng Approved)
+        var transitionViolation = ContractRules.ValidateStatusTransition(contract.Status, ContractStatus.PendingApproval);
+        if (transitionViolation is not null)
+        {
+            throw new BusinessRuleException(
+                transitionViolation.Code,
+                transitionViolation.Message,
+                [new ApiErrorDetail(transitionViolation.Field, transitionViolation.Message)]);
+        }
+
+        // 6. Cưỡng chế CTR-02: gom đầy đủ mọi điều kiện còn thiếu; nếu thiếu thì từ chối và giữ nguyên DB
+        var ctr02Violations = ContractRules.ValidateForSubmit(contract);
+        if (ctr02Violations.Count > 0)
+        {
+            var details = ctr02Violations
+                .Select(v => new ApiErrorDetail(v.Field, v.Message))
+                .ToList();
+
+            throw new BusinessRuleException(
+                ContractRules.Ctr02SubmitRequirementsNotMetCode,
+                "Contract does not satisfy submission requirements (CTR-02).",
+                details);
+        }
+
+        // 7. Kiểm tra khóa SubmissionKey không bị dùng trùng cho hợp đồng khác
+        if (!string.IsNullOrEmpty(effectiveKey))
+        {
+            var keyUsedByAnother = await dbContext.Contracts
+                .AsNoTracking()
+                .AnyAsync(c => c.Id != id && c.SubmissionKey == effectiveKey, cancellationToken);
+
+            if (keyUsedByAnother)
+            {
+                throw new ConflictException(
+                    "SUBMISSION_KEY_ALREADY_USED",
+                    $"Submission key '{effectiveKey}' is already used by another contract.",
+                    [new ApiErrorDetail("submissionKey", "Submission key must be unique across contracts.")]);
+            }
+        }
+
+        // 8. Chuyển trạng thái sang PendingApproval, ghi nhận SubmittedAt/SubmissionKey và lưu PostgreSQL
+        var previousStatus = contract.Status.ToString();
+        var now = DateTime.UtcNow;
+
+        contract.Status = ContractStatus.PendingApproval;
+        contract.SubmittedAt = now;
+        contract.SubmissionKey = effectiveKey;
+        contract.UpdatedAt = now;
+
+        await dbContext.SaveChangesAsync(cancellationToken);
+
+        return new SubmitContractResponse(
+            contract.Id,
+            contract.ContractNo,
+            previousStatus,
+            contract.Status.ToString(),
+            now,
+            contract.SubmissionKey,
+            false,
+            approvalSimulationNote);
+    }
+
+    private static string? ResolveSubmissionKey(string? headerKey, string? bodyKey)
+    {
+        var normalizedHeader = NormalizeOptional(headerKey);
+        var normalizedBody = NormalizeOptional(bodyKey);
+
+        if (!string.IsNullOrEmpty(normalizedHeader) &&
+            !string.IsNullOrEmpty(normalizedBody) &&
+            !string.Equals(normalizedHeader, normalizedBody, StringComparison.Ordinal))
+        {
+            throw new ValidationException(
+                "Submission key mismatch.",
+                [new ApiErrorDetail(
+                    "submissionKey",
+                    "Idempotency-Key header and submissionKey body field must match when both are provided.")]);
+        }
+
+        var effectiveKey = normalizedHeader ?? normalizedBody;
+        if (effectiveKey is { Length: > 100 })
+        {
+            throw new ValidationException(
+                "Invalid submission key.",
+                [new ApiErrorDetail("submissionKey", "SubmissionKey must not exceed 100 characters.")]);
+        }
+
+        return effectiveKey;
+    }
+
     private async Task<Customer> EnsureActiveCustomerAsync(int customerId, CancellationToken cancellationToken)
     {
         var customer = await dbContext.Customers
