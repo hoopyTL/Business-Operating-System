@@ -23,6 +23,7 @@ builder.Services.AddDbContext<QtkdDbContext>(options =>
 
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IContractService, ContractService>();
+builder.Services.AddScoped<IPricingService, PricingService>();
 
 builder.Services.AddControllers();
 // Chuẩn hóa lỗi binding/validation tự động của ASP.NET Core về cùng định dạng ApiErrorResponse
