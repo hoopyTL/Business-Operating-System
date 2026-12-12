@@ -101,6 +101,8 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
         var errors = CollectContractFieldErrors(
             contractNo,
             request.CustomerId,
+            request.StartDate,
+            request.EndDate,
             request.TotalValue,
             paymentTerms,
             serviceTerms);
@@ -111,6 +113,12 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
             for (var i = 0; i < request.Attachments.Count; i++)
             {
                 var item = request.Attachments[i];
+                if (item is null)
+                {
+                    errors.Add(new ApiErrorDetail($"attachments[{i}]", "Attachment item must not be null."));
+                    continue;
+                }
+
                 var fileName = item.FileName?.Trim() ?? string.Empty;
                 var fileUrl = item.FileUrl?.Trim() ?? string.Empty;
 
@@ -212,7 +220,17 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
                 "CONTRACT_NOT_FOUND",
                 $"Contract with id {id} was not found.");
 
-        // 2. Kiểm tra nếu client cố đổi trạng thái qua PUT (cưỡng chế CTR-03 và chặn bỏ qua /submit)
+        // 2. Cưỡng chế CTR-01 trước tiên: chỉ cho sửa hợp đồng ở Draft hoặc RevisionRequested
+        var editViolation = ContractRules.ValidateCanEdit(contract.Status);
+        if (editViolation is not null)
+        {
+            throw new BusinessRuleException(
+                editViolation.Code,
+                editViolation.Message,
+                [new ApiErrorDetail(editViolation.Field, editViolation.Message)]);
+        }
+
+        // 3. Kiểm tra nếu client cố đổi trạng thái qua PUT (cưỡng chế CTR-03 và chặn bỏ qua /submit)
         if (!string.IsNullOrWhiteSpace(request.Status))
         {
             var requestedStatus = ParseContractStatus(request.Status, "status");
@@ -234,16 +252,6 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
             }
         }
 
-        // 3. Cưỡng chế CTR-01: chỉ cho sửa hợp đồng ở Draft hoặc RevisionRequested
-        var editViolation = ContractRules.ValidateCanEdit(contract.Status);
-        if (editViolation is not null)
-        {
-            throw new BusinessRuleException(
-                editViolation.Code,
-                editViolation.Message,
-                [new ApiErrorDetail(editViolation.Field, editViolation.Message)]);
-        }
-
         // 4. Chuẩn hóa và kiểm tra trường dữ liệu đầu vào
         var contractNo = request.ContractNo?.Trim() ?? string.Empty;
         var paymentTerms = NormalizeOptional(request.PaymentTerms);
@@ -252,6 +260,8 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
         var errors = CollectContractFieldErrors(
             contractNo,
             request.CustomerId,
+            request.StartDate,
+            request.EndDate,
             request.TotalValue,
             paymentTerms,
             serviceTerms);
@@ -576,6 +586,8 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
     private static List<ApiErrorDetail> CollectContractFieldErrors(
         string contractNo,
         int customerId,
+        DateOnly startDate,
+        DateOnly endDate,
         decimal totalValue,
         string? paymentTerms,
         string? serviceTerms)
@@ -594,6 +606,16 @@ public class ContractService(QtkdDbContext dbContext) : IContractService
         if (customerId <= 0)
         {
             errors.Add(new ApiErrorDetail("customerId", "CustomerId must be a positive integer."));
+        }
+
+        if (startDate == default)
+        {
+            errors.Add(new ApiErrorDetail("startDate", "StartDate is required."));
+        }
+
+        if (endDate == default)
+        {
+            errors.Add(new ApiErrorDetail("endDate", "EndDate is required."));
         }
 
         if (totalValue < 0)

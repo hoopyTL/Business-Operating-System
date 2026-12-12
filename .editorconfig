@@ -61,3 +61,7 @@ dotnet_diagnostic.IDE0005.severity = warning
 dotnet_diagnostic.CA1848.severity = none
 dotnet_diagnostic.CA2007.severity = none
 dotnet_diagnostic.CA1822.severity = suggestion
+
+# Cho phép quy ước đặt tên test Method_Scenario_Expected của xUnit
+[tests/**/*.cs]
+dotnet_diagnostic.CA1707.severity = none

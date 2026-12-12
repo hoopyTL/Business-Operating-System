@@ -139,14 +139,53 @@ docker exec -it qtkd-postgres psql -U qtkd_user -d qtkd_dev \
   -c 'SELECT "Id", "PriceListId", "ServiceCode", "ServiceName", "Unit", "UnitPrice" FROM price_items ORDER BY "Id";'
 ```
 
-## 6. Kiểm tra chất lượng mã nguồn
+## 6. Chạy kiểm thử tự động (xUnit)
+
+Hệ thống tách riêng 2 project kiểm thử trong thư mục `tests/`:
+- `tests/QTKD.UnitTests`: kiểm thử thuần C# cho các quy tắc nghiệp vụ `CTR-01`, `CTR-02`, `CTR-03` (không cần cơ sở dữ liệu).
+- `tests/QTKD.IntegrationTests`: kiểm thử API kết hợp PostgreSQL thật trên database kiểm thử riêng **`qtkd_test`** (tự áp dụng migration, chạy ở môi trường `Testing` không auto-seed, có safety guard chặn chạy nhầm lên `qtkd_dev`, và làm sạch bảng trước mỗi test).
+
+### 6.1. Chạy riêng Unit Tests (không cần Docker)
+
+```bash
+dotnet test tests/QTKD.UnitTests
+```
+
+### 6.2. Chạy Integration Tests trên database `qtkd_test`
+
+Đảm bảo container PostgreSQL đang chạy (`docker compose up -d --wait`). Nếu cấu hình `ConnectionStrings:DefaultConnection` đã có sẵn trong `dotnet user-secrets` của `src/QTKD.Api`, `QTKD.IntegrationTests` sẽ tự động chuyển database sang `qtkd_test`. Bạn cũng có thể chỉ định tường minh chuỗi kết nối qua biến môi trường `QTKD_TEST_CONNECTION_STRING` (đặc biệt hữu ích khi đổi `POSTGRES_PORT` cục bộ, ví dụ `5433`):
+
+```bash
+QTKD_TEST_CONNECTION_STRING="Host=localhost;Port=5432;Database=qtkd_test;Username=qtkd_user;Password=<POSTGRES_PASSWORD>" \
+  dotnet test tests/QTKD.IntegrationTests
+```
+
+### 6.3. Chạy toàn bộ test và xuất báo cáo TRX
+
+```bash
+dotnet test QTKD.sln
+
+# Xuất riêng 2 file TRX vào docs/evidence/ (tránh ghi đè giữa 2 project test)
+dotnet test tests/QTKD.UnitTests --results-directory docs/evidence --logger "trx;LogFileName=unit-tests.trx"
+dotnet test tests/QTKD.IntegrationTests --results-directory docs/evidence --logger "trx;LogFileName=integration-tests.trx"
+```
+
+Chi tiết bảng kiểm thử `TC01–TC08`, thống kê Unit/Integration Tests và nhật ký các lỗi đã phát hiện & khắc phục được lưu tại `docs/test-report.md`.
+
+### 6.4. Lưu ý vận hành và giới hạn phiên bản hiện tại
+
+- **Xung đột cổng PostgreSQL `5432`:** Nếu máy cục bộ đã có tiến trình khác dùng cổng `5432`, chạy `POSTGRES_PORT=5433 docker compose up -d --wait` và cập nhật `Port=5433` trong `ConnectionStrings:DefaultConnection` / `QTKD_TEST_CONNECTION_STRING`.
+- **Lỗi còn tồn tại:** Không còn lỗi chức năng trong phạm vi `Customer`, `Contract`, `ContractAttachment`, `US03 Submit` và `Pricing` (toàn bộ 67 test tự động đều đạt).
+- **Giới hạn phạm vi:** Chưa triển khai luồng phê duyệt nhiều cấp (`Approval`), xác thực/phân quyền, lưu trữ file nhị phân, thanh toán (`Payment`) và giao diện web.
+
+## 7. Kiểm tra chất lượng mã nguồn
 
 ```bash
 dotnet format QTKD.sln --verify-no-changes
 dotnet build QTKD.sln --no-incremental
 ```
 
-## 7. Cấu trúc dự án và tài liệu
+## 8. Cấu trúc dự án và tài liệu
 
 ```text
 .
@@ -159,22 +198,26 @@ dotnet build QTKD.sln --no-incremental
 │   └── init-db.sql
 ├── src/
 │   └── QTKD.Api/
-│       ├── Common/          # Mẫu phản hồi chuẩn ApiResponse<T> & ApiErrorResponse
-│       ├── Exceptions/      # Ngoại lệ ứng dụng ánh xạ 400 / 404 / 409 / 422
-│       ├── Middleware/      # GlobalExceptionMiddleware xử lý lỗi tập trung
-│       ├── Controllers/     # CustomersController, ContractsController, PriceListsController
-│       ├── Services/        # CustomerService, ContractService, PricingService
+│       ├── Common/                  # Mẫu phản hồi chuẩn ApiResponse<T> & ApiErrorResponse
+│       ├── Exceptions/              # Ngoại lệ ứng dụng ánh xạ 400 / 404 / 409 / 422
+│       ├── Middleware/              # GlobalExceptionMiddleware xử lý lỗi tập trung
+│       ├── Controllers/             # CustomersController, ContractsController, PriceListsController
+│       ├── Services/                # CustomerService, ContractService, PricingService
 │       ├── Domain/
-│       │   ├── Entities/    # Entities thuần C#
-│       │   ├── Enums/       # CustomerStatus, ContractStatus
-│       │   └── Rules/       # Quy tắc nghiệp vụ ContractRules (CTR-01..03)
-│       ├── DTOs/            # Customers/, Contracts/, Pricing/
-│       ├── Data/            # QtkdDbContext, Fluent Configurations và Seed
-│       └── Migrations/      # EF Core Migrations
+│       │   ├── Entities/            # Entities thuần C#
+│       │   ├── Enums/               # CustomerStatus, ContractStatus
+│       │   └── Rules/               # Quy tắc nghiệp vụ ContractRules (CTR-01..03)
+│       ├── DTOs/                    # Customers/, Contracts/, Pricing/
+│       ├── Data/                    # QtkdDbContext, Fluent Configurations và Seed
+│       └── Migrations/              # EF Core Migrations
+├── tests/
+│   ├── QTKD.UnitTests/              # Unit tests cho quy tắc CTR-01, CTR-02, CTR-03
+│   └── QTKD.IntegrationTests/       # Integration tests TC01–TC08 & Pricing trên qtkd_test
 └── docs/
-    ├── api-specification.md # Danh sách API, mẫu phản hồi/lỗi và request/response mẫu
-    ├── business-rules.md    # Đặc tả US03, giả định CTR-02, giới hạn mô phỏng, bảng đối chiếu code
-    ├── database-design.md   # Sơ đồ thành phần kiến trúc và ERD cơ sở dữ liệu
-    ├── evidence/            # Ảnh chụp kiểm chứng API và PostgreSQL
-    └── requirements/        # Tài liệu đề bài và yêu cầu nộp bài
+    ├── api-specification.md         # Danh sách API, mẫu phản hồi/lỗi và request/response mẫu
+    ├── business-rules.md            # Đặc tả US03, giả định CTR-02, giới hạn mô phỏng, bảng đối chiếu code
+    ├── database-design.md           # Sơ đồ thành phần kiến trúc và ERD cơ sở dữ liệu
+    ├── test-report.md               # Bảng kiểm thử TC01–TC08, thống kê test và nhật ký sửa lỗi
+    ├── evidence/                    # Minh chứng API, PostgreSQL và kết quả TRX
+    └── requirements/                # Tài liệu đề bài và yêu cầu nộp bài
 ```
