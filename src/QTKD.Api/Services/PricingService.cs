@@ -106,6 +106,11 @@ public class PricingService(QtkdDbContext dbContext) : IPricingService
             errors.Add(new ApiErrorDetail("contractId", "ContractId must be a positive integer when provided."));
         }
 
+        if (request.EffectiveDate == default)
+        {
+            errors.Add(new ApiErrorDetail("effectiveDate", "EffectiveDate is required."));
+        }
+
         if (errors.Count > 0)
         {
             throw new ValidationException("PriceList data is invalid.", errors);
