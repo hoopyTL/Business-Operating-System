@@ -83,3 +83,6 @@ app.UseAuthorization();
 app.MapControllers();
 
 app.Run();
+
+// Cho phép WebApplicationFactory<Program> khởi tạo ứng dụng trong QTKD.IntegrationTests
+public partial class Program;
