@@ -1,0 +1,1313 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="f759d726-df8b-455b-880b-fd0dcb26b48c" name="@Nguyens-MacBook-Pro-2 2026-12-12 21:45:06" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-12T21:45:06.2647260+07:00" queuing="2026-12-12T21:45:06.2647260+07:00" start="2026-12-12T21:45:04.4097000+07:00" finish="2026-12-12T21:45:07.2535150+07:00" />
+  <TestSettings name="default" id="b2955b42-3400-45bf-9a2a-9c54c6a4dcde">
+    <Deployment runDeploymentRoot="_Nguyens-MacBook-Pro-2_2026-12-12_21_45_06" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="422bd5d6-db4e-40c9-904f-07b6a7cc45f7" testId="f6a52e05-0c28-ba2b-d750-2e23c134af0c" testName="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC05_SubmitContract_CustomerBecameSuspended_RejectedByCtr02AndRemainsDraft" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0292395" startTime="2026-12-12T21:45:06.7864780+07:00" endTime="2026-12-12T21:45:06.8371870+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="422bd5d6-db4e-40c9-904f-07b6a7cc45f7" />
+    <UnitTestResult executionId="f9041b62-3847-42bd-a904-ee1436b61b42" testId="6d5926b5-f5e4-8238-e239-8600a29afa61" testName="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC08_SubmitContract_DuplicateSubmission_PreventsDuplicateProcessing" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0423966" startTime="2026-12-12T21:45:06.8805060+07:00" endTime="2026-12-12T21:45:06.9428760+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f9041b62-3847-42bd-a904-ee1436b61b42" />
+    <UnitTestResult executionId="6c27dadc-6729-486b-afb1-c8ef3119f471" testId="f8de32dc-11e0-9dc5-6efb-d97c70a21647" testName="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC08_SubmitContract_ReuseSubmissionKeyOnDifferentContract_Returns409AndKeepsSecondDraft" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0790815" startTime="2026-12-12T21:45:06.5877840+07:00" endTime="2026-12-12T21:45:06.6895910+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6c27dadc-6729-486b-afb1-c8ef3119f471" />
+    <UnitTestResult executionId="9589e158-e4ad-4962-9e07-c69d95c40dfb" testId="a7a9d5bb-8a34-b78d-a788-1c157e71b0f9" testName="QTKD.IntegrationTests.ContractsIntegrationTests.TC03_UpdateContract_InDraft_UpdatesDatabaseAndPreservesAttachments" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0323735" startTime="2026-12-12T21:45:07.0321830+07:00" endTime="2026-12-12T21:45:07.0898840+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9589e158-e4ad-4962-9e07-c69d95c40dfb" />
+    <UnitTestResult executionId="32fc7b95-cd79-451c-b53e-945ae896b171" testId="54240586-ca55-75c2-98b9-3e2005f76d26" testName="QTKD.IntegrationTests.PricingIntegrationTests.AddPriceItem_NonExistentPriceList_Returns404" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0063570" startTime="2026-12-12T21:45:06.0646750+07:00" endTime="2026-12-12T21:45:06.0937250+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32fc7b95-cd79-451c-b53e-945ae896b171" />
+    <UnitTestResult executionId="570beb40-dc47-45fd-9630-9c7a26c7e760" testId="54935fd6-0c9e-f4e1-be7c-d60a39589517" testName="QTKD.IntegrationTests.CustomersIntegrationTests.UpdateCustomer_ChangeStatusToSuspended_PersistsStatusInDatabase" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0361877" startTime="2026-12-12T21:45:06.4544130+07:00" endTime="2026-12-12T21:45:06.5111540+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="570beb40-dc47-45fd-9630-9c7a26c7e760" />
+    <UnitTestResult executionId="af6aa3a0-a9ff-4f66-813c-a3052b6a2559" testId="d1ea1923-d12e-d425-f1c6-063f46db8e3b" testName="QTKD.IntegrationTests.ContractsIntegrationTests.TC04_UpdateContract_InPendingApprovalWithStatusField_ReturnsCtr01InsteadOfGenericStatusError" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0236156" startTime="2026-12-12T21:45:07.0917720+07:00" endTime="2026-12-12T21:45:07.1383320+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af6aa3a0-a9ff-4f66-813c-a3052b6a2559" />
+    <UnitTestResult executionId="0b1fd907-aae4-4b74-ac6a-4838b9789564" testId="bebe4e7e-c03a-a6e0-e34d-0c9155fe4249" testName="QTKD.IntegrationTests.ContractsIntegrationTests.CreateContract_NullElementInAttachmentsArray_Returns400InsteadOf500" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0085673" startTime="2026-12-12T21:45:07.1782220+07:00" endTime="2026-12-12T21:45:07.2068640+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0b1fd907-aae4-4b74-ac6a-4838b9789564" />
+    <UnitTestResult executionId="7d9ba3a9-0afe-47b2-ad95-91337a9410ae" testId="42cba496-ad28-ce3b-e921-9d3583bbdf07" testName="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC06_SubmitContract_ValidContract_TransitionsToPendingApprovalAndPersists" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0739062" startTime="2026-12-12T21:45:06.6897510+07:00" endTime="2026-12-12T21:45:06.7862610+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7d9ba3a9-0afe-47b2-ad95-91337a9410ae" />
+    <UnitTestResult executionId="dd77665e-4f9c-419d-bc9c-7f7d0629ca06" testId="21bd4d12-0f9d-05b2-ab4d-a31b81c1e2c2" testName="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC05_SubmitContract_MissingCtr02Requirements_RejectedAndRemainsDraftInDatabase" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0199570" startTime="2026-12-12T21:45:06.8373430+07:00" endTime="2026-12-12T21:45:06.8781600+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd77665e-4f9c-419d-bc9c-7f7d0629ca06" />
+    <UnitTestResult executionId="12fe27a1-d57b-4491-8dc7-f925d019cc8a" testId="816d1454-4f12-4dd4-18ef-ba9288e122c6" testName="QTKD.IntegrationTests.CustomersIntegrationTests.TC01_CreateCustomer_ValidRequest_PersistsAndReadsBackFromApiAndDatabase" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0248993" startTime="2026-12-12T21:45:06.5414180+07:00" endTime="2026-12-12T21:45:06.5875630+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12fe27a1-d57b-4491-8dc7-f925d019cc8a" />
+    <UnitTestResult executionId="ab547999-c718-497d-8a53-01bc4e648b2a" testId="86ae09d8-9400-56d1-1cb6-5e4cb40a7ddc" testName="QTKD.IntegrationTests.PricingIntegrationTests.CreatePriceList_MissingEffectiveDate_Returns400ValidationErrorAndDoesNotPersist" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.1861873" startTime="2026-12-12T21:45:05.6318130+07:00" endTime="2026-12-12T21:45:05.8738020+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab547999-c718-497d-8a53-01bc4e648b2a" />
+    <UnitTestResult executionId="811d62ee-5529-4d8e-b1e0-b9c86983b508" testId="11e63033-e2f8-8077-fef6-1c73a11b2a7f" testName="QTKD.IntegrationTests.PricingIntegrationTests.CreatePriceListAndAddItems_ValidRequests_PersistsAndReadsBackFromDatabase" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.3036659" startTime="2026-12-12T21:45:06.0939060+07:00" endTime="2026-12-12T21:45:06.4197260+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="811d62ee-5529-4d8e-b1e0-b9c86983b508" />
+    <UnitTestResult executionId="86909a61-7753-45ee-bae4-a8a439be7a2a" testId="f6b0df19-c8c3-2aae-3bf8-998c10895453" testName="QTKD.IntegrationTests.CustomersIntegrationTests.CreateCustomer_DuplicateCodeCaseInsensitive_Returns409AndKeepsSingleRow" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0091787" startTime="2026-12-12T21:45:06.5112980+07:00" endTime="2026-12-12T21:45:06.5412500+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86909a61-7753-45ee-bae4-a8a439be7a2a" />
+    <UnitTestResult executionId="15cc7ced-bf52-4bc7-89e4-dcb67c84aea7" testId="bad62b1a-e638-fcb9-2ca9-04cfb6f0d6eb" testName="QTKD.IntegrationTests.CustomersIntegrationTests.TC02_CreateCustomer_MissingRequiredFields_Returns400AndDoesNotPersist" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0068626" startTime="2026-12-12T21:45:06.4211660+07:00" endTime="2026-12-12T21:45:06.4542700+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15cc7ced-bf52-4bc7-89e4-dcb67c84aea7" />
+    <UnitTestResult executionId="3d4087ad-f4c1-49d2-bce1-dd108a035d10" testId="543c64ef-2e53-361d-aa9f-cf6fc7648087" testName="QTKD.IntegrationTests.ContractsIntegrationTests.CreateContract_MissingStartDate_Returns400ValidationErrorAndDoesNotPersist" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0097891" startTime="2026-12-12T21:45:06.9431830+07:00" endTime="2026-12-12T21:45:06.9753360+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d4087ad-f4c1-49d2-bce1-dd108a035d10" />
+    <UnitTestResult executionId="08f646d9-ba8c-4a45-a67e-04b6af8a7624" testId="b5f834d4-44d1-6fa8-3426-2f4ce75fdcdf" testName="QTKD.IntegrationTests.PricingIntegrationTests.AddPriceItem_NonPositiveUnitPrice_Returns422AndDoesNotPersist" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.1645982" startTime="2026-12-12T21:45:05.8794360+07:00" endTime="2026-12-12T21:45:06.0640070+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08f646d9-ba8c-4a45-a67e-04b6af8a7624" />
+    <UnitTestResult executionId="6f3149db-9b74-4a61-8315-da842f06ce44" testId="297de8a6-81b8-3d56-95ac-4660ca52180c" testName="QTKD.IntegrationTests.ContractsIntegrationTests.TC04_UpdateContract_InPendingApproval_RejectedByCtr01AndDatabaseUnchanged" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0364524" startTime="2026-12-12T21:45:06.9755220+07:00" endTime="2026-12-12T21:45:07.0319600+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6f3149db-9b74-4a61-8315-da842f06ce44" />
+    <UnitTestResult executionId="b87d1a74-ef6f-41ce-b9ba-fabc271e7b21" testId="333257af-5dae-998d-6012-3309a1918d53" testName="QTKD.IntegrationTests.ContractsIntegrationTests.TC07_UpdateContract_DirectDraftToApproved_RejectedByCtr03AndRemainsDraft" computerName="Nguyens-MacBook-Pro-2" duration="00:00:00.0178521" startTime="2026-12-12T21:45:07.1387360+07:00" endTime="2026-12-12T21:45:07.1780780+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b87d1a74-ef6f-41ce-b9ba-fabc271e7b21" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC08_SubmitContract_ReuseSubmissionKeyOnDifferentContract_Returns409AndKeepsSecondDraft" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="f8de32dc-11e0-9dc5-6efb-d97c70a21647">
+      <Execution id="6c27dadc-6729-486b-afb1-c8ef3119f471" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractSubmissionIntegrationTests" name="TC08_SubmitContract_ReuseSubmissionKeyOnDifferentContract_Returns409AndKeepsSecondDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.CustomersIntegrationTests.TC01_CreateCustomer_ValidRequest_PersistsAndReadsBackFromApiAndDatabase" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="816d1454-4f12-4dd4-18ef-ba9288e122c6">
+      <Execution id="12fe27a1-d57b-4491-8dc7-f925d019cc8a" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.CustomersIntegrationTests" name="TC01_CreateCustomer_ValidRequest_PersistsAndReadsBackFromApiAndDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.PricingIntegrationTests.CreatePriceList_MissingEffectiveDate_Returns400ValidationErrorAndDoesNotPersist" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="86ae09d8-9400-56d1-1cb6-5e4cb40a7ddc">
+      <Execution id="ab547999-c718-497d-8a53-01bc4e648b2a" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.PricingIntegrationTests" name="CreatePriceList_MissingEffectiveDate_Returns400ValidationErrorAndDoesNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.TC03_UpdateContract_InDraft_UpdatesDatabaseAndPreservesAttachments" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="a7a9d5bb-8a34-b78d-a788-1c157e71b0f9">
+      <Execution id="9589e158-e4ad-4962-9e07-c69d95c40dfb" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="TC03_UpdateContract_InDraft_UpdatesDatabaseAndPreservesAttachments" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC05_SubmitContract_MissingCtr02Requirements_RejectedAndRemainsDraftInDatabase" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="21bd4d12-0f9d-05b2-ab4d-a31b81c1e2c2">
+      <Execution id="dd77665e-4f9c-419d-bc9c-7f7d0629ca06" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractSubmissionIntegrationTests" name="TC05_SubmitContract_MissingCtr02Requirements_RejectedAndRemainsDraftInDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.TC07_UpdateContract_DirectDraftToApproved_RejectedByCtr03AndRemainsDraft" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="333257af-5dae-998d-6012-3309a1918d53">
+      <Execution id="b87d1a74-ef6f-41ce-b9ba-fabc271e7b21" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="TC07_UpdateContract_DirectDraftToApproved_RejectedByCtr03AndRemainsDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.PricingIntegrationTests.AddPriceItem_NonExistentPriceList_Returns404" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="54240586-ca55-75c2-98b9-3e2005f76d26">
+      <Execution id="32fc7b95-cd79-451c-b53e-945ae896b171" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.PricingIntegrationTests" name="AddPriceItem_NonExistentPriceList_Returns404" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.TC04_UpdateContract_InPendingApprovalWithStatusField_ReturnsCtr01InsteadOfGenericStatusError" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="d1ea1923-d12e-d425-f1c6-063f46db8e3b">
+      <Execution id="af6aa3a0-a9ff-4f66-813c-a3052b6a2559" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="TC04_UpdateContract_InPendingApprovalWithStatusField_ReturnsCtr01InsteadOfGenericStatusError" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC05_SubmitContract_CustomerBecameSuspended_RejectedByCtr02AndRemainsDraft" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="f6a52e05-0c28-ba2b-d750-2e23c134af0c">
+      <Execution id="422bd5d6-db4e-40c9-904f-07b6a7cc45f7" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractSubmissionIntegrationTests" name="TC05_SubmitContract_CustomerBecameSuspended_RejectedByCtr02AndRemainsDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.CreateContract_MissingStartDate_Returns400ValidationErrorAndDoesNotPersist" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="543c64ef-2e53-361d-aa9f-cf6fc7648087">
+      <Execution id="3d4087ad-f4c1-49d2-bce1-dd108a035d10" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="CreateContract_MissingStartDate_Returns400ValidationErrorAndDoesNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.CreateContract_NullElementInAttachmentsArray_Returns400InsteadOf500" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="bebe4e7e-c03a-a6e0-e34d-0c9155fe4249">
+      <Execution id="0b1fd907-aae4-4b74-ac6a-4838b9789564" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="CreateContract_NullElementInAttachmentsArray_Returns400InsteadOf500" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.CustomersIntegrationTests.CreateCustomer_DuplicateCodeCaseInsensitive_Returns409AndKeepsSingleRow" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="f6b0df19-c8c3-2aae-3bf8-998c10895453">
+      <Execution id="86909a61-7753-45ee-bae4-a8a439be7a2a" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.CustomersIntegrationTests" name="CreateCustomer_DuplicateCodeCaseInsensitive_Returns409AndKeepsSingleRow" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractsIntegrationTests.TC04_UpdateContract_InPendingApproval_RejectedByCtr01AndDatabaseUnchanged" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="297de8a6-81b8-3d56-95ac-4660ca52180c">
+      <Execution id="6f3149db-9b74-4a61-8315-da842f06ce44" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractsIntegrationTests" name="TC04_UpdateContract_InPendingApproval_RejectedByCtr01AndDatabaseUnchanged" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.CustomersIntegrationTests.TC02_CreateCustomer_MissingRequiredFields_Returns400AndDoesNotPersist" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="bad62b1a-e638-fcb9-2ca9-04cfb6f0d6eb">
+      <Execution id="15cc7ced-bf52-4bc7-89e4-dcb67c84aea7" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.CustomersIntegrationTests" name="TC02_CreateCustomer_MissingRequiredFields_Returns400AndDoesNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.PricingIntegrationTests.AddPriceItem_NonPositiveUnitPrice_Returns422AndDoesNotPersist" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="b5f834d4-44d1-6fa8-3426-2f4ce75fdcdf">
+      <Execution id="08f646d9-ba8c-4a45-a67e-04b6af8a7624" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.PricingIntegrationTests" name="AddPriceItem_NonPositiveUnitPrice_Returns422AndDoesNotPersist" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC06_SubmitContract_ValidContract_TransitionsToPendingApprovalAndPersists" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="42cba496-ad28-ce3b-e921-9d3583bbdf07">
+      <Execution id="7d9ba3a9-0afe-47b2-ad95-91337a9410ae" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractSubmissionIntegrationTests" name="TC06_SubmitContract_ValidContract_TransitionsToPendingApprovalAndPersists" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.ContractSubmissionIntegrationTests.TC08_SubmitContract_DuplicateSubmission_PreventsDuplicateProcessing" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="6d5926b5-f5e4-8238-e239-8600a29afa61">
+      <Execution id="f9041b62-3847-42bd-a904-ee1436b61b42" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.ContractSubmissionIntegrationTests" name="TC08_SubmitContract_DuplicateSubmission_PreventsDuplicateProcessing" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.CustomersIntegrationTests.UpdateCustomer_ChangeStatusToSuspended_PersistsStatusInDatabase" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="54935fd6-0c9e-f4e1-be7c-d60a39589517">
+      <Execution id="570beb40-dc47-45fd-9630-9c7a26c7e760" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.CustomersIntegrationTests" name="UpdateCustomer_ChangeStatusToSuspended_PersistsStatusInDatabase" />
+    </UnitTest>
+    <UnitTest name="QTKD.IntegrationTests.PricingIntegrationTests.CreatePriceListAndAddItems_ValidRequests_PersistsAndReadsBackFromDatabase" storage="/users/hoopy/my drive (nguyenvanhop248@gmail.com)/hk1 - year 4/ptudhttthd/lab/business-operating-system/tests/qtkd.integrationtests/bin/debug/net10.0/qtkd.integrationtests.dll" id="11e63033-e2f8-8077-fef6-1c73a11b2a7f">
+      <Execution id="811d62ee-5529-4d8e-b1e0-b9c86983b508" />
+      <TestMethod codeBase="/Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/tests/QTKD.IntegrationTests/bin/Debug/net10.0/QTKD.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.IntegrationTests.PricingIntegrationTests" name="CreatePriceListAndAddItems_ValidRequests_PersistsAndReadsBackFromDatabase" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="f6a52e05-0c28-ba2b-d750-2e23c134af0c" executionId="422bd5d6-db4e-40c9-904f-07b6a7cc45f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6d5926b5-f5e4-8238-e239-8600a29afa61" executionId="f9041b62-3847-42bd-a904-ee1436b61b42" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f8de32dc-11e0-9dc5-6efb-d97c70a21647" executionId="6c27dadc-6729-486b-afb1-c8ef3119f471" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a7a9d5bb-8a34-b78d-a788-1c157e71b0f9" executionId="9589e158-e4ad-4962-9e07-c69d95c40dfb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="54240586-ca55-75c2-98b9-3e2005f76d26" executionId="32fc7b95-cd79-451c-b53e-945ae896b171" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="54935fd6-0c9e-f4e1-be7c-d60a39589517" executionId="570beb40-dc47-45fd-9630-9c7a26c7e760" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d1ea1923-d12e-d425-f1c6-063f46db8e3b" executionId="af6aa3a0-a9ff-4f66-813c-a3052b6a2559" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bebe4e7e-c03a-a6e0-e34d-0c9155fe4249" executionId="0b1fd907-aae4-4b74-ac6a-4838b9789564" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42cba496-ad28-ce3b-e921-9d3583bbdf07" executionId="7d9ba3a9-0afe-47b2-ad95-91337a9410ae" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="21bd4d12-0f9d-05b2-ab4d-a31b81c1e2c2" executionId="dd77665e-4f9c-419d-bc9c-7f7d0629ca06" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="816d1454-4f12-4dd4-18ef-ba9288e122c6" executionId="12fe27a1-d57b-4491-8dc7-f925d019cc8a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="86ae09d8-9400-56d1-1cb6-5e4cb40a7ddc" executionId="ab547999-c718-497d-8a53-01bc4e648b2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="11e63033-e2f8-8077-fef6-1c73a11b2a7f" executionId="811d62ee-5529-4d8e-b1e0-b9c86983b508" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f6b0df19-c8c3-2aae-3bf8-998c10895453" executionId="86909a61-7753-45ee-bae4-a8a439be7a2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bad62b1a-e638-fcb9-2ca9-04cfb6f0d6eb" executionId="15cc7ced-bf52-4bc7-89e4-dcb67c84aea7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="543c64ef-2e53-361d-aa9f-cf6fc7648087" executionId="3d4087ad-f4c1-49d2-bce1-dd108a035d10" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b5f834d4-44d1-6fa8-3426-2f4ce75fdcdf" executionId="08f646d9-ba8c-4a45-a67e-04b6af8a7624" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="297de8a6-81b8-3d56-95ac-4660ca52180c" executionId="6f3149db-9b74-4a61-8315-da842f06ce44" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="333257af-5dae-998d-6012-3309a1918d53" executionId="b87d1a74-ef6f-41ce-b9ba-fabc271e7b21" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="19" executed="19" passed="19" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.13)
+[xUnit.net 00:00:00.04]   Discovering: QTKD.IntegrationTests
+[xUnit.net 00:00:00.07]   Discovered:  QTKD.IntegrationTests
+[xUnit.net 00:00:00.08]   Starting:    QTKD.IntegrationTests
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Testing
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /Users/hoopy/My Drive (nguyenvanhop248@gmail.com)/HK1 - Year 4/PTUDHTTTHD/Lab/Business-Operating-System/src/QTKD.Api
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (
+          "MigrationId" character varying(150) NOT NULL,
+          "ProductVersion" character varying(32) NOT NULL,
+          CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")
+      );
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT "MigrationId", "ProductVersion"
+      FROM "__EFMigrationsHistory"
+      ORDER BY "MigrationId";
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (27ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception VALIDATION_ERROR (400) for POST /api/pricelists
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM price_lists AS p
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?' (DbType = Date), @p5='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO price_lists ("ContractId", "CreatedAt", "CustomerId", "EffectiveDate", "EndDate", "Name")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM price_lists AS p
+          WHERE p."Id" = @priceListId)
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception INVALID_UNIT_PRICE (422) for POST /api/pricelists/1/items
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM price_items AS p
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM price_lists AS p
+          WHERE p."Id" = @priceListId)
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception PRICE_LIST_NOT_FOUND (404) for POST /api/pricelists/99999/items
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId_Value='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @request_CustomerId_Value
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@request_ContractId_Value='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @request_ContractId_Value
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?' (DbType = Date), @p5='?'], CommandType='Text', CommandTimeout='30']
+      INSERT INTO price_lists ("ContractId", "CreatedAt", "CustomerId", "EffectiveDate", "EndDate", "Name")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM price_lists AS p
+          WHERE p."Id" = @priceListId)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32), @codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM price_items AS p
+          WHERE p."PriceListId" = @priceListId AND p."ServiceCode" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?', @p3='?', @p4='?' (DbType = Decimal)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO price_items ("PriceListId", "ServiceCode", "ServiceName", "Unit", "UnitPrice")
+      VALUES (@p0, @p1, @p2, @p3, @p4)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM price_lists AS p
+          WHERE p."Id" = @priceListId)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT p."Id", p."PriceListId", p."ServiceCode", p."ServiceName", p."Unit", p."UnitPrice"
+      FROM price_items AS p
+      WHERE p."PriceListId" = @priceListId
+      ORDER BY p."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT p1."Id", p1."ContractId", p1."CreatedAt", p1."CustomerId", p1."EffectiveDate", p1."EndDate", p1."Name", p0."Id", p0."PriceListId", p0."ServiceCode", p0."ServiceName", p0."Unit", p0."UnitPrice"
+      FROM (
+          SELECT p."Id", p."ContractId", p."CreatedAt", p."CustomerId", p."EffectiveDate", p."EndDate", p."Name"
+          FROM price_lists AS p
+          WHERE p."Id" = @priceListId
+          LIMIT 1
+      ) AS p1
+      LEFT JOIN price_items AS p0 ON p1."Id" = p0."PriceListId"
+      ORDER BY p1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (26ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception VALIDATION_ERROR (400) for POST /api/customers
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM customers AS c
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Id" &lt;&gt; @id AND c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?', @p2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE customers SET "Name" = @p0, "Status" = @p1, "UpdatedAt" = @p2
+      WHERE "Id" = @p3;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customer_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customer_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CUSTOMER_CODE_ALREADY_EXISTS (409) for POST /api/customers
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM customers AS c
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Code", c."Name", c."TaxCode", c."Address", c."Representative", c."ContactInfo", c."Status"::text, c."CreatedAt", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@createdBody_Data_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @createdBody_Data_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @effectiveKey='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."SubmissionKey" = @effectiveKey)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?', @p1='?', @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "Status" = @p0, "SubmissionKey" = @p1, "SubmittedAt" = @p2, "UpdatedAt" = @p3
+      WHERE "Id" = @p4;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @effectiveKey='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."SubmissionKey" = @effectiveKey)
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception SUBMISSION_KEY_ALREADY_USED (409) for POST /api/contracts/2/submit
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@secondContract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @secondContract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?' (DbType = Decimal), @p2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "ServiceTerms" = @p0, "TotalValue" = @p1, "UpdatedAt" = @p2
+      WHERE "Id" = @p3;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contractId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p5='?' (DbType = Int32), @p4='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p0, @p1, @p2, @p3)
+      RETURNING "Id";
+      UPDATE contracts SET "UpdatedAt" = @p4
+      WHERE "Id" = @p5;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @effectiveKey='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."SubmissionKey" = @effectiveKey)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?', @p1='?', @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "Status" = @p0, "SubmissionKey" = @p1, "SubmittedAt" = @p2, "UpdatedAt" = @p3
+      WHERE "Id" = @p4;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CustomerId", s."Code", s."Name", s."StartDate", s."EndDate", s."TotalValue", s."PaymentTerms", s."ServiceTerms", s.c, s."SubmittedAt", s."SubmissionKey", s."CreatedAt", s."UpdatedAt", s."Id0", c1."Id", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CustomerId", c0."Code", c0."Name", c."StartDate", c."EndDate", c."TotalValue", c."PaymentTerms", c."ServiceTerms", c."Status"::text AS c, c."SubmittedAt", c."SubmissionKey", c."CreatedAt", c."UpdatedAt", c0."Id" AS "Id0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0", c1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@draft_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @draft_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Id" &lt;&gt; @id AND c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE customers SET "Status" = @p0, "UpdatedAt" = @p1
+      WHERE "Id" = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_02_SUBMIT_REQUIREMENTS_NOT_MET (422) for POST /api/contracts/1/submit
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_02_SUBMIT_REQUIREMENTS_NOT_MET (422) for POST /api/contracts/1/submit
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@incompleteDraft_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @incompleteDraft_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32), @effectiveKey='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."SubmissionKey" = @effectiveKey)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?', @p1='?', @p2='?' (DbType = DateTime), @p3='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "Status" = @p0, "SubmissionKey" = @p1, "SubmittedAt" = @p2, "UpdatedAt" = @p3
+      WHERE "Id" = @p4;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CONTRACT_ALREADY_SUBMITTED (409) for POST /api/contracts/1/submit
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CONTRACT_ALREADY_SUBMITTED (409) for POST /api/contracts/1/submit
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception VALIDATION_ERROR (400) for POST /api/contracts
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM contracts AS c
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "Status" = @p0, "SubmittedAt" = @p1, "UpdatedAt" = @p2
+      WHERE "Id" = @p3;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_01_CONTRACT_NOT_EDITABLE (422) for PUT /api/contracts/1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contractId
+      LIMIT 1
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_01_CONTRACT_NOT_EDITABLE (422) for POST /api/contracts/1/attachments
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c1."Id", c1."ContractNo", c1."CreatedAt", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."SubmissionKey", c1."SubmittedAt", c1."TotalValue", c1."UpdatedAt", c0."Id", c0."ContractId", c0."FileName", c0."FileUrl", c0."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+          FROM contracts AS c
+          WHERE c."Id" = @contract_Id
+          LIMIT 1
+      ) AS c1
+      LEFT JOIN contract_attachments AS c0 ON c1."Id" = c0."ContractId"
+      ORDER BY c1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (24ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32), @contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."Id" &lt;&gt; @id AND c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p6='?' (DbType = Int32), @p0='?' (DbType = Date), @p1='?', @p2='?', @p3='?' (DbType = Date), @p4='?' (DbType = Decimal), @p5='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "EndDate" = @p0, "PaymentTerms" = @p1, "ServiceTerms" = @p2, "StartDate" = @p3, "TotalValue" = @p4, "UpdatedAt" = @p5
+      WHERE "Id" = @p6;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@draft_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c1."Id", c1."ContractNo", c1."CreatedAt", c1."CustomerId", c1."EndDate", c1."PaymentTerms", c1."ServiceTerms", c1."StartDate", c1."Status", c1."SubmissionKey", c1."SubmittedAt", c1."TotalValue", c1."UpdatedAt", c0."Id", c0."ContractId", c0."FileName", c0."FileUrl", c0."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+          FROM contracts AS c
+          WHERE c."Id" = @draft_Id
+          LIMIT 1
+      ) AS c1
+      LEFT JOIN contract_attachments AS c0 ON c1."Id" = c0."ContractId"
+      ORDER BY c1."Id"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (22ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      UPDATE contracts SET "Status" = @p0, "SubmittedAt" = @p1, "UpdatedAt" = @p2
+      WHERE "Id" = @p3;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_01_CONTRACT_NOT_EDITABLE (422) for PUT /api/contracts/1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @contract_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."Address", c."Code", c."ContactInfo", c."CreatedAt", c."Name", c."Representative", c."Status", c."TaxCode", c."UpdatedAt"
+      FROM customers AS c
+      WHERE c."Id" = @customerId
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@contractNoPattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM contracts AS c
+          WHERE c."ContractNo" ILIKE @contractNoPattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?' (DbType = DateTime), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?' (DbType = Date), @p7='?', @p8='?', @p9='?' (DbType = DateTime), @p10='?' (DbType = Decimal), @p11='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contracts ("ContractNo", "CreatedAt", "CustomerId", "EndDate", "PaymentTerms", "ServiceTerms", "StartDate", "Status", "SubmissionKey", "SubmittedAt", "TotalValue", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?', @p14='?', @p15='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO contract_attachments ("ContractId", "FileName", "FileUrl", "UploadedAt")
+      VALUES (@p12, @p13, @p14, @p15)
+      RETURNING "Id";
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT s."Id", s."ContractNo", s."CreatedAt", s."CustomerId", s."EndDate", s."PaymentTerms", s."ServiceTerms", s."StartDate", s."Status", s."SubmissionKey", s."SubmittedAt", s."TotalValue", s."UpdatedAt", s."Id0", s."Address", s."Code", s."ContactInfo", s."CreatedAt0", s."Name", s."Representative", s."Status0", s."TaxCode", s."UpdatedAt0", c1."Id", c1."ContractId", c1."FileName", c1."FileUrl", c1."UploadedAt"
+      FROM (
+          SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt", c0."Id" AS "Id0", c0."Address", c0."Code", c0."ContactInfo", c0."CreatedAt" AS "CreatedAt0", c0."Name", c0."Representative", c0."Status" AS "Status0", c0."TaxCode", c0."UpdatedAt" AS "UpdatedAt0"
+          FROM contracts AS c
+          INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"
+          WHERE c."Id" = @id
+          LIMIT 1
+      ) AS s
+      LEFT JOIN contract_attachments AS c1 ON s."Id" = c1."ContractId"
+      ORDER BY s."Id", s."Id0"
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception CTR_03_DIRECT_APPROVAL_FORBIDDEN (422) for PUT /api/contracts/1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@draft_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT c."Id", c."ContractNo", c."CreatedAt", c."CustomerId", c."EndDate", c."PaymentTerms", c."ServiceTerms", c."StartDate", c."Status", c."SubmissionKey", c."SubmittedAt", c."TotalValue", c."UpdatedAt"
+      FROM contracts AS c
+      WHERE c."Id" = @draft_Id
+      LIMIT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      TRUNCATE TABLE
+          price_items,
+          price_lists,
+          contract_attachments,
+          contracts,
+          customers
+      RESTART IDENTITY CASCADE;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@codePattern='?'], CommandType='Text', CommandTimeout='30']
+      SELECT EXISTS (
+          SELECT 1
+          FROM customers AS c
+          WHERE c."Code" ILIKE @codePattern ESCAPE '\')
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?' (DbType = DateTime), @p4='?', @p5='?', @p6='?', @p7='?', @p8='?' (DbType = DateTime)], CommandType='Text', CommandTimeout='30']
+      INSERT INTO customers ("Address", "Code", "ContactInfo", "CreatedAt", "Name", "Representative", "Status", "TaxCode", "UpdatedAt")
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)
+      RETURNING "Id";
+warn: QTKD.Api.Middleware.GlobalExceptionMiddleware[0]
+      Handled application exception VALIDATION_ERROR (400) for POST /api/contracts
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT count(*)::int
+      FROM contracts AS c
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+[xUnit.net 00:00:02.49]   Finished:    QTKD.IntegrationTests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

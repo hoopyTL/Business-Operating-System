@@ -29,6 +29,7 @@ coverage/
 *.coverage
 *.coveragexml
 *.trx
+!docs/evidence/*.trx
 
 # Submission archives & videos
 *.zip
